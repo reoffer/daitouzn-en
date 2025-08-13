@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>选择国家</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 80vh;
+      font-family: "微软雅黑", Arial, sans-serif;
+      background: linear-gradient(135deg, #000000 0%);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px 20px 20px;
+      background: rgb(255 255 255 / 5%);
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 2em;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+      text-align: left;
+      color: #fff;
+    }
+    .logo span {
+      background: #fff200;
+      color: #1747c5;
+      padding: 0 6px;
+      border-radius: 2px;
+      margin-left: 2px;
+    }
+    h1 {
+      font-size: 2.8em;
+      margin: 0 0 10px 0;
+      font-weight: bold;
+      line-height: 1.1;
+    }
+    h2 {
+      font-size: 2.2em;
+      margin: 0 0 30px 0;
+      font-weight: bold;
+      line-height: 1.1;
+    }
+    .flags {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .flag-option {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .flag-option:hover {
+      transform: scale(1.05);
+    }
+    .flag-img {
+      width: 160px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      border: 2px solid #fff;
+      background: #fff;
+    }
+    .flag-label {
+      margin-top: 12px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+    }
+    .desc {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      text-align: left;
+      color: #fff;
+    }
+    .desc strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1.1em;
+    }
+    .desc a {
+      color: #fff200;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px 5px 10px 5px;
+      }
+      h1, h2 {
+        font-size: 1.5em;
+      }
+      .flags {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .flag-img {
+        width: 100px;
+        height: 60px;
+      }
+      .desc {
+        font-size: 0.95em;
+        padding-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">全球流量<span>开户&代投</span></div>
+    <h3>选择语言</h3>
+    <h3>Select language</h3>
+    <div class="flags">
+      <div class="flag-option" onclick="window.location.href='cn/'">
+        <img class="flag-img" src="css/cn.svg" alt="United States">
+        <div class="flag-label">中文</div>
+      </div>
+      <div class="flag-option" onclick="window.location.href='en/'">
+        <img class="flag-img" src="css/Flag_of_the_United_States.svg" alt="United States">
+        <div class="flag-label">English</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

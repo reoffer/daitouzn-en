@@ -1,0 +1,36 @@
+<svg width="900" height="600" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+  <!-- 红色背景 -->
+  <rect width="30" height="20" fill="#EE1C25" />
+
+  <!-- 定义五角星路径 -->
+  <defs>
+    <path id="star" d="
+      M0,-1 
+      L0.2245,-0.3090 
+      L0.9511,-0.3090 
+      L0.3633,0.1180 
+      L0.5878,0.8090 
+      L0,0.3820 
+      L-0.5878,0.8090 
+      L-0.3633,0.1180 
+      L-0.9511,-0.3090 
+      L-0.2245,-0.3090 
+      Z" />
+  </defs>
+
+  <!-- 大星，中心在 (5,5)，尺寸为外接圆直径 3（scale=1.5） -->
+  <use href="#star" fill="#FFFF00" transform="translate(5,5) scale(1.5)" />
+
+  <!-- 四颗小星，直径为 1（scale=0.5） -->
+  <!-- 小星1：中心 (10,2)，朝向大星 -->
+  <use href="#star" fill="#FFFF00" transform="translate(10,2) rotate(23.2) scale(0.5)" />
+  
+  <!-- 小星2：中心 (12,4)，朝向大星 -->
+  <use href="#star" fill="#FFFF00" transform="translate(12,4) rotate(45) scale(0.5)" />
+  
+  <!-- 小星3：中心 (12,7)，朝向大星 -->
+  <use href="#star" fill="#FFFF00" transform="translate(12,7) rotate(20) scale(0.5)" />
+  
+  <!-- 小星4：中心 (10,9)，朝向大星 -->
+  <use href="#star" fill="#FFFF00" transform="translate(10,9) rotate(-5) scale(0.5)" />
+</svg>
